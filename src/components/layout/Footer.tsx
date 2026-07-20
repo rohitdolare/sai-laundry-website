@@ -9,7 +9,7 @@ export async function Footer() {
   const tn = await getTranslations("nav");
 
   return (
-    <footer className="border-t border-line bg-bg-elevated pb-16 md:pb-0">
+    <footer className="border-t border-line bg-bg-elevated pb-28 md:pb-0">
       <div className="container-x section-pad !py-14 md:!py-16">
         <div className="grid gap-10 md:grid-cols-[1.2fr_1fr_1fr]">
           <div>
@@ -30,11 +30,12 @@ export async function Footer() {
               {(
                 [
                   ["/", "home"],
-                  ["/about", "about"],
                   ["/services", "services"],
                   ["/pricing", "pricing"],
                   ["/branches", "branches"],
                   ["/contact", "contact"],
+                  ["/about", "about"],
+                  ["/gallery", "gallery"],
                 ] as const
               ).map(([href, key]) => (
                 <li key={href}>

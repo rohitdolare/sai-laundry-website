@@ -10,6 +10,9 @@ import { Footer } from "@/components/layout/Footer";
 import { LoadingScreen } from "@/components/layout/LoadingScreen";
 import { MobileContactBar } from "@/components/layout/MobileContactBar";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
+import { ScrollProgress } from "@/components/layout/ScrollProgress";
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
+import { ThemeScript } from "@/components/theme/ThemeScript";
 import { siteConfig, buildLocalBusinessJsonLd } from "@/lib/seo";
 import type { Metadata } from "next";
 
@@ -88,23 +91,30 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       className={`${display.variable} ${body.variable} ${displayMr.variable} ${bodyMr.variable} h-full`}
+      suppressHydrationWarning
     >
+      <head>
+        <ThemeScript />
+      </head>
       <body className="min-h-full bg-bg text-ink antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <NextIntlClientProvider messages={messages}>
-          <LenisProvider>
-            <LoadingScreen />
-            <Navbar />
-            <main className="flex-1 pb-16 md:pb-0">
-              <PageTransition>{children}</PageTransition>
-            </main>
-            <Footer />
-            <FloatingWhatsApp message={whatsappMessage} />
-            <MobileContactBar whatsappMessage={whatsappMessage} />
-          </LenisProvider>
+          <ThemeProvider>
+            <LenisProvider>
+              <ScrollProgress />
+              <LoadingScreen />
+              <Navbar />
+              <main className="flex-1 pb-32 md:pb-0">
+                <PageTransition>{children}</PageTransition>
+              </main>
+              <Footer />
+              <FloatingWhatsApp message={whatsappMessage} />
+              <MobileContactBar whatsappMessage={whatsappMessage} />
+            </LenisProvider>
+          </ThemeProvider>
         </NextIntlClientProvider>
       </body>
     </html>

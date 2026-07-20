@@ -31,8 +31,8 @@ export function ParallaxImage({
     target: ref,
     offset: ["start start", "end start"],
   });
-  const y = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
-  const scale = useTransform(scrollYProgress, [0, 1], [1.08, 1.18]);
+  const y = useTransform(scrollYProgress, [0, 1], ["0%", "14%"]);
+  const scale = useTransform(scrollYProgress, [0, 1], [1.06, 1.14]);
 
   return (
     <div ref={ref} className={cn("absolute inset-0 overflow-hidden", className)}>
@@ -49,8 +49,10 @@ export function ParallaxImage({
           className="object-cover"
         />
       </motion.div>
-      <div className="absolute inset-0 bg-gradient-to-b from-bg/55 via-bg/45 to-bg" />
-      <div className="texture-noise absolute inset-0 opacity-60" />
+      <div className="absolute inset-0 bg-gradient-to-b from-bg-inverse/55 via-bg-inverse/55 to-bg-inverse/90" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_20%,var(--parallax-veil)_100%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,var(--parallax-gold),transparent_45%)]" />
+      <div className="texture-noise absolute inset-0 opacity-25" />
     </div>
   );
 }

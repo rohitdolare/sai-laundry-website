@@ -1,13 +1,18 @@
-import { getTranslations } from "next-intl/server";
+"use client";
+
+import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { Stagger, StaggerItem } from "@/components/motion/Reveal";
+import { IconFrame } from "@/components/ui/IconFrame";
 import { featuredServiceIds } from "@/content/services";
+import { serviceIcons } from "@/lib/icons";
+import { Shirt } from "lucide-react";
 
-export async function ServicesPreview() {
-  const t = await getTranslations("home");
-  const ts = await getTranslations("services");
-  const tc = await getTranslations("common");
+export function ServicesPreview() {
+  const t = useTranslations("home");
+  const ts = useTranslations("services");
+  const tc = useTranslations("common");
 
   return (
     <section className="section-pad">
@@ -26,19 +31,23 @@ export async function ServicesPreview() {
         </div>
 
         <Stagger className="mt-12 grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-          {featuredServiceIds.map((id) => (
-            <StaggerItem
-              key={id}
-              className="bg-bg p-6 transition-colors hover:bg-surface md:p-8"
-            >
-              <p className="font-display text-2xl text-ink">
-                {ts(`items.${id}.title`)}
-              </p>
-              <p className="mt-3 text-sm leading-relaxed text-muted">
-                {ts(`items.${id}.desc`)}
-              </p>
-            </StaggerItem>
-          ))}
+          {featuredServiceIds.map((id) => {
+            const Icon = serviceIcons[id] ?? Shirt;
+            return (
+              <StaggerItem
+                key={id}
+                className="group bg-bg-elevated p-6 transition-colors hover:bg-surface md:p-8"
+              >
+                <IconFrame icon={Icon} className="mb-5" />
+                <p className="font-display text-2xl text-ink transition-colors group-hover:text-gold-soft">
+                  {ts(`items.${id}.title`)}
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-muted">
+                  {ts(`items.${id}.desc`)}
+                </p>
+              </StaggerItem>
+            );
+          })}
         </Stagger>
       </div>
     </section>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { setRequestLocale, getTranslations } from "next-intl/server";
-import { SectionHeader } from "@/components/ui/SectionHeader";
+import { PageHero } from "@/components/ui/PageHero";
 import { BranchCard } from "@/components/sections/BranchCard";
 import { branches } from "@/content/branches";
 
@@ -26,15 +26,15 @@ export default async function BranchesPage({
   const whatsappMessage = messages.whatsappMessage as string;
 
   return (
-    <div className="pt-24 md:pt-28">
-      <section className="section-pad">
+    <div>
+      <PageHero
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        subtitle={t("subtitle")}
+      />
+      <section className="section-pad !pt-10">
         <div className="container-x">
-          <SectionHeader
-            eyebrow={t("eyebrow")}
-            title={t("title")}
-            subtitle={t("subtitle")}
-            className="mb-12"
-          />
+          <p className="mb-8 text-sm text-muted">{t("sameRates")}</p>
           <div className="space-y-8">
             {branches.map((branch, i) => (
               <BranchCard

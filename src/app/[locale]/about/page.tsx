@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { setRequestLocale, getTranslations } from "next-intl/server";
+import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/Reveal";
 import { GoldLine } from "@/components/motion/GoldLine";
@@ -28,16 +29,12 @@ export default async function AboutPage({
   const values = t.raw("values") as string[];
 
   return (
-    <div className="pt-24 md:pt-28">
-      <section className="section-pad !pb-10">
-        <div className="container-x">
-          <SectionHeader
-            eyebrow={t("eyebrow")}
-            title={t("title")}
-            subtitle={t("intro")}
-          />
-        </div>
-      </section>
+    <div>
+      <PageHero
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        subtitle={t("intro")}
+      />
 
       <section className="border-y border-line bg-bg-elevated section-pad">
         <div className="container-x grid gap-10 md:grid-cols-2 md:gap-16">
@@ -91,7 +88,7 @@ export default async function AboutPage({
             {values.map((value) => (
               <StaggerItem
                 key={value}
-                className="border border-line bg-bg/50 px-5 py-6"
+                className="border border-line bg-surface px-5 py-6"
               >
                 <p className="font-display text-xl text-ink">{value}</p>
               </StaggerItem>
@@ -108,6 +105,7 @@ export default async function AboutPage({
               [
                 ["2001", "t2001"],
                 ["Growth", "growth"],
+                ["Branch 2", "branch2"],
                 ["Today", "today"],
               ] as const
             ).map(([label, key], i) => (

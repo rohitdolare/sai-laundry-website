@@ -27,7 +27,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
           className={cn(
             "min-h-9 min-w-9 rounded-[var(--radius)] px-2 transition-colors",
             locale === l
-              ? "bg-gold text-bg"
+              ? "bg-gold text-on-gold"
               : "text-muted hover:text-ink",
           )}
           aria-pressed={locale === l}
