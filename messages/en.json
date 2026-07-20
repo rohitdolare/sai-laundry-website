@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "title": "Sai Laundry — Premium Laundry & Dry Cleaning in Shiroli",
+    "description": "Family-owned premium laundry and dry cleaning in Shiroli Pulachi since 2001. Transparent pricing, trusted garment care. Walk-in only."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "pricing": "Pricing",
+    "gallery": "Gallery",
+    "branches": "Branches",
+    "contact": "Contact",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "common": {
+    "brand": "Sai Laundry",
+    "tagline": "Trusted Care for Every Fabric Since 2001",
+    "walkInNote": "Walk-in only · Shiroli Pulachi",
+    "callNow": "Call Now",
+    "viewPricing": "View Price List",
+    "whatsappUs": "WhatsApp",
+    "learnMore": "Learn more",
+    "seeAll": "See all",
+    "since": "Since 2001",
+    "years": "25+",
+    "yearsLabel": "Years of trusted care",
+    "closedTuesday": "Closed on Tuesday",
+    "hoursLabel": "Hours",
+    "manager": "Managed by",
+    "getDirections": "Get directions",
+    "iron": "Iron",
+    "dryClean": "Dry Clean",
+    "na": "—"
+  },
+  "home": {
+    "headline": "Premium Laundry & Dry Cleaning Services",
+    "subheadline": "Trusted by Shiroli Families Since 2001",
+    "aboutEyebrow": "Our story",
+    "aboutTitle": "A family legacy of care",
+    "aboutBody": "Founded in 2001 by Shri Shivaji Kondiba Dolare, Sai Laundry brought premium laundry and dry cleaning to Shiroli Pulachi — so families no longer had to travel to Kolhapur city for quality garment care.",
+    "whyEyebrow": "Why choose us",
+    "whyTitle": "Built on trust, refined by care",
+    "whyItems": {
+      "family": "Family-owned since 2001",
+      "quality": "Quality before quantity",
+      "pricing": "Transparent pricing",
+      "fast": "Fast, reliable service",
+      "care": "Care for every garment",
+      "community": "Serving Shiroli with pride"
+    },
+    "servicesEyebrow": "What we offer",
+    "servicesTitle": "Complete garment care",
+    "pricingEyebrow": "Transparent rates",
+    "pricingTitle": "Clear prices. No surprises.",
+    "pricingCta": "See full price list",
+    "galleryEyebrow": "Gallery",
+    "galleryTitle": "Craft behind every finish",
+    "testimonialsEyebrow": "What families say",
+    "testimonialsTitle": "Trusted by our community",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Common questions",
+    "ctaTitle": "Visit Sai Laundry today",
+    "ctaBody": "Two convenient branches in Shiroli. Walk in — we'll take care of the rest."
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "Our story",
+    "intro": "Sai Laundry was founded in 2001 with a simple vision: bring reliable, affordable, premium laundry services to the people of Shiroli Pulachi.",
+    "storyTitle": "How it began",
+    "storyBody": "At that time, residents had to travel all the way to Kolhapur city for quality laundry and dry cleaning. Recognizing this inconvenience, Shri Shivaji Kondiba Dolare established Sai Laundry to serve the local community with honesty, quality, and care.",
+    "legacyTitle": "A living legacy",
+    "legacyBody": "Today, the next generation continues this promise — Branch 1 managed by Shri Sugriv Shivaji Dolare and Branch 2 by Shri Ankush Dolare — with the same values that built our reputation for over 25 years.",
+    "visionTitle": "Vision",
+    "visionBody": "To be the most trusted and preferred premium laundry service in Shiroli by delivering exceptional garment care with honesty, quality, and convenience.",
+    "missionTitle": "Mission",
+    "missionItems": [
+      "Deliver premium-quality laundry services",
+      "Handle every garment with care",
+      "Make laundry simple and convenient",
+      "Continue serving the local community with trust",
+      "Build lifelong customer relationships"
+    ],
+    "valuesTitle": "Core values",
+    "values": [
+      "Customer First",
+      "Quality Before Quantity",
+      "Trust",
+      "Honesty",
+      "Consistency",
+      "Care For Every Garment",
+      "Community Service",
+      "Family-Owned Values"
+    ],
+    "timelineTitle": "Our journey",
+    "timeline": {
+      "t2001": "Sai Laundry founded in Shiroli Pulachi",
+      "growth": "Growing trust among families, students & professionals",
+      "today": "Two branches. Same family. Same promise."
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Premium care for every fabric",
+    "subtitle": "From everyday laundry to delicate dry cleaning and commercial care — all under one trusted roof.",
+    "cta": "Visit a branch to get started",
+    "items": {
+      "laundry": { "title": "Laundry", "desc": "Everyday wash with careful handling and a clean, fresh finish." },
+      "dryCleaning": { "title": "Dry Cleaning", "desc": "Gentle care for formal wear, sarees, and delicate fabrics." },
+      "ironing": { "title": "Ironing", "desc": "Crisp, professional pressing for a polished everyday look." },
+      "steamIroning": { "title": "Steam Ironing", "desc": "Steam finish that refreshes fabric and softens creases." },
+      "washFold": { "title": "Wash & Fold", "desc": "Convenient wash and neatly folded return for busy schedules." },
+      "shoeCleaning": { "title": "Shoe Cleaning", "desc": "Careful cleaning to restore freshness and appearance." },
+      "blanketCleaning": { "title": "Blanket Cleaning", "desc": "Deep clean for blankets and heavy home textiles." },
+      "curtainCleaning": { "title": "Curtain Cleaning", "desc": "Refresh curtains while preserving fabric and drape." },
+      "carpetCleaning": { "title": "Carpet Cleaning", "desc": "Thorough cleaning for carpets and rugs." },
+      "sofaCleaning": { "title": "Sofa Cleaning", "desc": "Upholstery care that lifts dirt and refreshes fabric." },
+      "commercialLaundry": { "title": "Commercial Laundry", "desc": "Reliable volume care for local businesses." },
+      "hotelLaundry": { "title": "Hotel Laundry", "desc": "Consistent linen and garment care for hospitality needs." }
+    }
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Transparent price list",
+    "subtitle": "Clear rates for men's, women's, and kids' garments. Call us for custom or specialty items.",
+    "categories": {
+      "mens": "Men's",
+      "womens": "Women's",
+      "kids": "Kids'"
+    },
+    "note": "Prices in INR. Specialty or heavily soiled items may vary — ask at the counter.",
+    "callCustom": "Call for custom items"
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "A glimpse of our craft",
+    "subtitle": "Professional imagery for now — real shop photos coming soon."
+  },
+  "branches": {
+    "eyebrow": "Our branches",
+    "title": "Two doors. One family standard.",
+    "subtitle": "Visit either Sai Laundry branch in Shiroli. Same care, same values.",
+    "hoursOpen": "Wednesday – Monday · 9:00 AM – 8:00 PM",
+    "hoursClosed": "Tuesday · Closed"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Talk to us",
+    "subtitle": "No forms. Just call or WhatsApp the branch nearest you.",
+    "chooseBranch": "Choose a branch",
+    "note": "Shiroli Pulachi only · No pickup or delivery · Visit the shop"
+  },
+  "testimonials": {
+    "t1Name": "Priya Patil",
+    "t1Role": "Shiroli resident",
+    "t1Quote": "We've trusted Sai Laundry for years. Clothes always come back fresh, crisp, and carefully handled.",
+    "t2Name": "Amit Deshmukh",
+    "t2Role": "Working professional",
+    "t2Quote": "Transparent pricing and quick service. My go-to for formal wear and weekly laundry.",
+    "t3Name": "Sneha Kulkarni",
+    "t3Role": "Local family",
+    "t3Quote": "A true family business. They treat every saree and garment with genuine care."
+  },
+  "faq": {
+    "q1": "Do you offer pickup or delivery?",
+    "a1": "No. Sai Laundry is walk-in only. Please visit either of our Shiroli branches.",
+    "q2": "Which areas do you serve?",
+    "a2": "We currently serve Shiroli Pulachi only.",
+    "q3": "What are your working hours?",
+    "a3": "We are open Wednesday to Monday, 9:00 AM to 8:00 PM. Closed on Tuesday.",
+    "q4": "How does pricing work?",
+    "a4": "Our full price list is on the Pricing page, organized by men's, women's, and kids' garments with iron and dry-clean rates.",
+    "q5": "Can I message you on WhatsApp?",
+    "a5": "Yes. Use the WhatsApp button to chat with either branch — it's the fastest way to ask a quick question."
+  },
+  "footer": {
+    "tagline": "Premium laundry & dry cleaning since 2001",
+    "rights": "All rights reserved.",
+    "established": "Established 2001 · Shiroli Pulachi, Kolhapur"
+  },
+  "whatsappMessage": "Hello Sai Laundry, I would like to know more about your services."
+}
