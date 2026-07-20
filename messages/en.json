@@ -14,7 +14,17 @@
     "call": "Call",
     "whatsapp": "WhatsApp",
     "menu": "Menu",
-    "close": "Close"
+    "close": "Close",
+    "more": "More"
+  },
+  "theme": {
+    "label": "Theme",
+    "navy": "Soft navy",
+    "noir": "Dark gold"
+  },
+  "mobileBar": {
+    "chooseBranch": "Choose branch",
+    "calling": "Contacting"
   },
   "common": {
     "brand": "Sai Laundry",
@@ -28,14 +38,18 @@
     "since": "Since 2001",
     "years": "25+",
     "yearsLabel": "Years of trusted care",
-    "closedTuesday": "Closed on Tuesday",
+    "closedTuesday": "Closed Tuesday",
+    "closedNow": "Closed now · Opens 9 AM",
+    "openNow": "Open now · Until 8 PM",
     "hoursLabel": "Hours",
     "manager": "Managed by",
     "getDirections": "Get directions",
+    "openInMaps": "Open in Google Maps",
     "iron": "Iron",
     "dryClean": "Dry Clean",
     "na": "—",
     "ask": "Ask",
+    "askAtCounter": "Ask at counter",
     "sameRates": "Same rates at both branches",
     "bestFor": "Best for",
     "turnaround": "Typical time"
@@ -86,7 +100,8 @@
     "faqEyebrow": "FAQ",
     "faqTitle": "Common questions",
     "ctaTitle": "Visit Sai Laundry today",
-    "ctaBody": "Two convenient branches in Shiroli. Walk in — we'll take care of the rest."
+    "ctaBody": "Two convenient branches in Shiroli. Walk in — we'll take care of the rest.",
+    "ctaBranches": "View branches"
   },
   "about": {
     "eyebrow": "About us",
@@ -238,6 +253,9 @@
     },
     "note": "Prices in INR. Same rates at both branches. Heavily soiled, silk, embroidered, or specialty items may vary — ask at the counter.",
     "callCustom": "Call for custom items",
+    "searchPlaceholder": "Search items…",
+    "noResults": "No items match your search in this category.",
+    "popularBadge": "Popular",
     "policyTitle": "Service notes",
     "policies": {
       "turnaroundIron": "Ironing: same day or next day depending on load",
@@ -309,7 +327,33 @@
   "gallery": {
     "eyebrow": "Gallery",
     "title": "A glimpse of our craft",
-    "subtitle": "Professional imagery for now — real shop photos coming soon."
+    "subtitle": "An editorial look at pressing, folding, fabric care, and the spaces behind premium laundry — stock imagery for now, real shop photos soon.",
+    "note": "Images are professional placeholders. We will replace them with Sai Laundry’s own photographs.",
+    "filters": {
+      "all": "All",
+      "press": "Press",
+      "fold": "Fold",
+      "fabric": "Fabric",
+      "space": "Space"
+    },
+    "captions": {
+      "shirts": "Pressed & ready",
+      "folded": "Neat fold finish",
+      "steam": "Steam care",
+      "linen": "Fresh textiles",
+      "detail": "Attention to detail",
+      "workspace": "Care in process",
+      "row": "Everyday crisp",
+      "formal": "Formal wear care",
+      "knit": "Soft & stacked",
+      "room": "Clean atmosphere",
+      "hanging": "Ready to wear",
+      "texture": "Fabric close-up",
+      "racks": "Organised finish",
+      "display": "Garment display",
+      "towels": "Home textiles",
+      "textile": "Textile craft"
+    }
   },
   "branches": {
     "eyebrow": "Our branches",
@@ -322,9 +366,10 @@
   "contact": {
     "eyebrow": "Contact",
     "title": "Talk to us",
-    "subtitle": "No forms. Just call or WhatsApp the branch nearest you.",
+    "subtitle": "No forms. Pick a branch, then call or WhatsApp — the fastest way to get help.",
     "chooseBranch": "Choose a branch",
-    "note": "Shiroli Pulachi only · No pickup or delivery · Visit the shop"
+    "note": "Shiroli Pulachi only · No pickup or delivery · Visit the shop",
+    "seeBranches": "See full branch details & maps"
   },
   "testimonials": {
     "t1Name": "Priya Patil",

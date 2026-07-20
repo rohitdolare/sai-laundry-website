@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { Phone } from "lucide-react";
 import { setRequestLocale, getTranslations } from "next-intl/server";
-import { SectionHeader } from "@/components/ui/SectionHeader";
+import { PageHero } from "@/components/ui/PageHero";
 import { PriceTable } from "@/components/ui/PriceTable";
 import { Button } from "@/components/ui/Button";
 import { defaultCallHref } from "@/lib/contact";
@@ -26,16 +27,21 @@ export default async function PricingPage({
   const t = await getTranslations("pricing");
 
   return (
-    <div className="pt-24 md:pt-28">
-      <section className="section-pad">
+    <div>
+      <PageHero
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        subtitle={t("subtitle")}
+      />
+      <section className="section-pad !pt-10">
         <div className="container-x">
-          <SectionHeader
-            eyebrow={t("eyebrow")}
-            title={t("title")}
-            subtitle={t("subtitle")}
-            className="mb-10"
-          />
-          <PriceTable />
+          <Suspense
+            fallback={
+              <div className="py-20 text-center text-sm text-muted">…</div>
+            }
+          >
+            <PriceTable />
+          </Suspense>
           <div className="mt-10">
             <Button href={defaultCallHref()}>
               <Phone className="size-4" />

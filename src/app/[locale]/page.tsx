@@ -1,14 +1,16 @@
 import { setRequestLocale } from "next-intl/server";
 import { Hero } from "@/components/home/Hero";
-import { AboutTeaser } from "@/components/home/AboutTeaser";
-import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { HowItWorks } from "@/components/home/HowItWorks";
-import { ServicesPreview } from "@/components/home/ServicesPreview";
 import { PopularRates } from "@/components/home/PopularRates";
-import { GalleryStrip } from "@/components/home/GalleryStrip";
+import { ServicesPreview } from "@/components/home/ServicesPreview";
+import { ImageBreak } from "@/components/home/ImageBreak";
+import { WhyChooseUs } from "@/components/home/WhyChooseUs";
+import { VisualStrip } from "@/components/home/VisualStrip";
 import { Testimonials } from "@/components/home/Testimonials";
 import { FaqSection } from "@/components/home/FaqSection";
 import { HomeCta } from "@/components/home/HomeCta";
+import { ServiceMarquee } from "@/components/home/ServiceMarquee";
+import { WaveDivider } from "@/components/ui/Art";
 
 export default async function HomePage({
   params,
@@ -24,12 +26,16 @@ export default async function HomePage({
   return (
     <>
       <Hero />
-      <AboutTeaser />
-      <WhyChooseUs />
+      <ServiceMarquee />
       <HowItWorks />
-      <ServicesPreview />
+      <WaveDivider className="container-x" />
       <PopularRates />
-      <GalleryStrip />
+      <ServicesPreview />
+      <WaveDivider className="container-x" />
+      <ImageBreak />
+      <WhyChooseUs />
+      <VisualStrip />
+      <WaveDivider className="container-x" />
       <Testimonials />
       <FaqSection />
       <HomeCta whatsappMessage={whatsappMessage} />

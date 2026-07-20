@@ -113,16 +113,49 @@ export const popularItemRefs = [
   { categoryId: "mens" as const, itemId: "shirtStarch" },
 ];
 
+/** Thumbnail stock images for popular rate cards */
+export const popularItemImages: Record<string, { src: string; alt: string }> = {
+  pantShirt: {
+    src: "https://images.unsplash.com/photo-1489987707025-afc232f7ea62?w=600&q=80",
+    alt: "Pressed shirt and formal wear",
+  },
+  saree6: {
+    src: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=80",
+    alt: "Elegant saree fabric",
+  },
+  blazer: {
+    src: "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&q=80",
+    alt: "Formal blazer",
+  },
+  punjabiOdhani: {
+    src: "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&q=80",
+    alt: "Traditional outfit fabric",
+  },
+  schoolUniform: {
+    src: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80",
+    alt: "School uniform style clothing",
+  },
+  shirtStarch: {
+    src: "https://images.unsplash.com/photo-1545173168-9f1947eebb7f?w=600&q=80",
+    alt: "Crisp starched shirts",
+  },
+};
+
 export function getPopularItems() {
   return popularItemRefs
     .map((ref) => {
       const category = pricing.find((c) => c.id === ref.categoryId);
       const item = category?.items.find((i) => i.id === ref.itemId);
       if (!category || !item) return null;
-      return { categoryId: category.id, item };
+      return {
+        categoryId: category.id,
+        item,
+        image: popularItemImages[item.id],
+      };
     })
     .filter(Boolean) as Array<{
     categoryId: PriceCategoryId;
     item: PriceItem;
+    image?: { src: string; alt: string };
   }>;
 }
