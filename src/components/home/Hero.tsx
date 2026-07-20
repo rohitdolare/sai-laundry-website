@@ -20,7 +20,7 @@ export function Hero() {
     <section className="theme-inverse relative flex min-h-[100svh] items-end overflow-hidden pb-28 pt-28 md:items-center md:pb-24 md:pt-24">
       <ParallaxImage
         src={heroImage}
-        alt="Premium laundry and garment care"
+        alt="Premium laundry and garment care."
         priority
       />
       <ArtCorners inverse className="z-[1] hidden sm:block" />
