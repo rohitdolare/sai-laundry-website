@@ -10,4 +10,11 @@ export const faqItems: FaqItem[] = [
   { id: "3", questionKey: "q3", answerKey: "a3" },
   { id: "4", questionKey: "q4", answerKey: "a4" },
   { id: "5", questionKey: "q5", answerKey: "a5" },
+  { id: "6", questionKey: "q6", answerKey: "a6" },
+  { id: "7", questionKey: "q7", answerKey: "a7" },
+  { id: "8", questionKey: "q8", answerKey: "a8" },
+  { id: "9", questionKey: "q9", answerKey: "a9" },
+  { id: "10", questionKey: "q10", answerKey: "a10" },
+  { id: "11", questionKey: "q11", answerKey: "a11" },
+  { id: "12", questionKey: "q12", answerKey: "a12" },
 ];

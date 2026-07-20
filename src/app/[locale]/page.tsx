@@ -2,8 +2,9 @@ import { setRequestLocale } from "next-intl/server";
 import { Hero } from "@/components/home/Hero";
 import { AboutTeaser } from "@/components/home/AboutTeaser";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
+import { HowItWorks } from "@/components/home/HowItWorks";
 import { ServicesPreview } from "@/components/home/ServicesPreview";
-import { PricingTeaser } from "@/components/home/PricingTeaser";
+import { PopularRates } from "@/components/home/PopularRates";
 import { GalleryStrip } from "@/components/home/GalleryStrip";
 import { Testimonials } from "@/components/home/Testimonials";
 import { FaqSection } from "@/components/home/FaqSection";
@@ -25,8 +26,9 @@ export default async function HomePage({
       <Hero />
       <AboutTeaser />
       <WhyChooseUs />
+      <HowItWorks />
       <ServicesPreview />
-      <PricingTeaser />
+      <PopularRates />
       <GalleryStrip />
       <Testimonials />
       <FaqSection />

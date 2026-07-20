@@ -35,6 +35,7 @@ export default async function BranchesPage({
             subtitle={t("subtitle")}
             className="mb-12"
           />
+          <p className="mb-8 text-sm text-muted">{t("sameRates")}</p>
           <div className="space-y-8">
             {branches.map((branch, i) => (
               <BranchCard

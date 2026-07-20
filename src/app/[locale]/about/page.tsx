@@ -108,6 +108,7 @@ export default async function AboutPage({
               [
                 ["2001", "t2001"],
                 ["Growth", "growth"],
+                ["Branch 2", "branch2"],
                 ["Today", "today"],
               ] as const
             ).map(([label, key], i) => (

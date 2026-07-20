@@ -34,7 +34,11 @@
     "getDirections": "Get directions",
     "iron": "Iron",
     "dryClean": "Dry Clean",
-    "na": "—"
+    "na": "—",
+    "ask": "Ask",
+    "sameRates": "Same rates at both branches",
+    "bestFor": "Best for",
+    "turnaround": "Typical time"
   },
   "home": {
     "headline": "Premium Laundry & Dry Cleaning Services",
@@ -52,11 +56,29 @@
       "care": "Care for every garment",
       "community": "Serving Shiroli with pride"
     },
+    "howEyebrow": "How it works",
+    "howTitle": "Simple. Clear. Walk in.",
+    "howSteps": {
+      "bring": {
+        "title": "Bring your clothes",
+        "body": "Visit either branch with your garments. Tell us iron, dry clean, or wash & fold."
+      },
+      "care": {
+        "title": "We care for every piece",
+        "body": "Your items are sorted, cleaned, and finished with the care our family is known for."
+      },
+      "collect": {
+        "title": "Collect when ready",
+        "body": "Pick up on the promised day — fresh, crisp, and ready to wear."
+      }
+    },
     "servicesEyebrow": "What we offer",
     "servicesTitle": "Complete garment care",
     "pricingEyebrow": "Transparent rates",
     "pricingTitle": "Clear prices. No surprises.",
     "pricingCta": "See full price list",
+    "popularEyebrow": "Most requested",
+    "popularTitle": "Everyday rates families check first",
     "galleryEyebrow": "Gallery",
     "galleryTitle": "Craft behind every finish",
     "testimonialsEyebrow": "What families say",
@@ -97,42 +119,192 @@
     ],
     "timelineTitle": "Our journey",
     "timeline": {
-      "t2001": "Sai Laundry founded in Shiroli Pulachi",
-      "growth": "Growing trust among families, students & professionals",
-      "today": "Two branches. Same family. Same promise."
+      "t2001": "Sai Laundry founded in Shiroli Pulachi by Shri Shivaji Kondiba Dolare",
+      "growth": "Became the trusted choice for families, students & working professionals",
+      "branch2": "Second branch opened to serve more of Shiroli with the same standard",
+      "today": "Two branches. Next-generation management. Same family promise."
     }
   },
   "services": {
     "eyebrow": "Services",
     "title": "Premium care for every fabric",
-    "subtitle": "From everyday laundry to delicate dry cleaning and commercial care — all under one trusted roof.",
+    "subtitle": "From everyday laundry to delicate dry cleaning, home textiles, and commercial care — organised the way a growing premium laundry should be.",
     "cta": "Visit a branch to get started",
+    "groups": {
+      "everyday": "Everyday care",
+      "premium": "Premium & delicate",
+      "home": "Home textiles",
+      "commercial": "Commercial"
+    },
+    "turnaround": {
+      "sameDay": "Often same day",
+      "sameNext": "Same day or next day",
+      "oneTwoDays": "1–2 days",
+      "twoThreeDays": "Typically 2–3 days",
+      "twoFourDays": "Typically 2–4 days",
+      "askCounter": "Confirmed at counter",
+      "scheduled": "On agreed schedule"
+    },
+    "bestFor": {
+      "dailyWear": "Daily wear & household laundry",
+      "officeSchool": "Office wear, uniforms & school clothes",
+      "freshFinish": "Clothes that need a soft, fresh press",
+      "busyFamilies": "Weekly bulk laundry for busy homes",
+      "formalsDelicate": "Suits, sarees, formals & delicate fabrics",
+      "crispShirts": "Shirts that need a sharp starch finish",
+      "sareeSherwani": "Wedding & festive wear",
+      "footwear": "Casual & formal shoes",
+      "blanketsQuilts": "Blankets, quilts & heavy bedding",
+      "curtains": "Home curtains & drapes",
+      "rugsCarpets": "Rugs and carpets",
+      "upholstery": "Sofa & cushion cleaning",
+      "localBusiness": "Shops, clinics & local businesses",
+      "hospitality": "Hotels, lodges & guest houses",
+      "studentsStaff": "Hostels, uniforms & staff wear"
+    },
     "items": {
-      "laundry": { "title": "Laundry", "desc": "Everyday wash with careful handling and a clean, fresh finish." },
-      "dryCleaning": { "title": "Dry Cleaning", "desc": "Gentle care for formal wear, sarees, and delicate fabrics." },
-      "ironing": { "title": "Ironing", "desc": "Crisp, professional pressing for a polished everyday look." },
-      "steamIroning": { "title": "Steam Ironing", "desc": "Steam finish that refreshes fabric and softens creases." },
-      "washFold": { "title": "Wash & Fold", "desc": "Convenient wash and neatly folded return for busy schedules." },
-      "shoeCleaning": { "title": "Shoe Cleaning", "desc": "Careful cleaning to restore freshness and appearance." },
-      "blanketCleaning": { "title": "Blanket Cleaning", "desc": "Deep clean for blankets and heavy home textiles." },
-      "curtainCleaning": { "title": "Curtain Cleaning", "desc": "Refresh curtains while preserving fabric and drape." },
-      "carpetCleaning": { "title": "Carpet Cleaning", "desc": "Thorough cleaning for carpets and rugs." },
-      "sofaCleaning": { "title": "Sofa Cleaning", "desc": "Upholstery care that lifts dirt and refreshes fabric." },
-      "commercialLaundry": { "title": "Commercial Laundry", "desc": "Reliable volume care for local businesses." },
-      "hotelLaundry": { "title": "Hotel Laundry", "desc": "Consistent linen and garment care for hospitality needs." }
+      "laundry": {
+        "title": "Laundry",
+        "desc": "Everyday wash with careful sorting and a clean, fresh finish — ideal for regular family laundry."
+      },
+      "dryCleaning": {
+        "title": "Dry Cleaning",
+        "desc": "Gentle solvent care for blazers, sarees, suits, and fabrics that should not be washed at home."
+      },
+      "ironing": {
+        "title": "Ironing",
+        "desc": "Crisp professional pressing for shirts, pants, uniforms, and daily wear."
+      },
+      "steamIroning": {
+        "title": "Steam Ironing",
+        "desc": "Steam finish that softens creases and refreshes fabric without a harsh dry press."
+      },
+      "washFold": {
+        "title": "Wash & Fold",
+        "desc": "Wash, dry, and neatly fold — built for busy schedules and weekly bulk loads."
+      },
+      "starchFinish": {
+        "title": "Starch Finish",
+        "desc": "Extra-crisp starch for shirts and garments that need a sharp, formal look."
+      },
+      "weddingWear": {
+        "title": "Wedding & Festive Wear",
+        "desc": "Special handling for sarees, sherwanis, lehengas, and occasion outfits — rates confirmed at counter."
+      },
+      "shoeCleaning": {
+        "title": "Shoe Cleaning",
+        "desc": "Careful cleaning to restore freshness and appearance for everyday and formal footwear."
+      },
+      "blanketCleaning": {
+        "title": "Blanket Cleaning",
+        "desc": "Deep cleaning for single/double blankets and heavy bedding — especially popular before and after monsoon."
+      },
+      "curtainCleaning": {
+        "title": "Curtain Cleaning",
+        "desc": "Refresh curtains while preserving fabric feel and drape; priced per panel at the counter."
+      },
+      "carpetCleaning": {
+        "title": "Carpet Cleaning",
+        "desc": "Thorough cleaning for rugs and carpets sized and quoted at the branch."
+      },
+      "sofaCleaning": {
+        "title": "Sofa Cleaning",
+        "desc": "Upholstery care that lifts dust and refreshes fabric — quoted per seat or set."
+      },
+      "commercialLaundry": {
+        "title": "Commercial Laundry",
+        "desc": "Reliable volume laundry for local businesses with consistent quality and clear scheduling."
+      },
+      "hotelLaundry": {
+        "title": "Hotel Laundry",
+        "desc": "Linen and garment care for hospitality needs with dependable turnaround."
+      },
+      "hostelUniform": {
+        "title": "Hostel & Uniform Care",
+        "desc": "Practical laundry support for students, hostels, and staff uniforms in Shiroli."
+      }
     }
   },
   "pricing": {
     "eyebrow": "Pricing",
     "title": "Transparent price list",
-    "subtitle": "Clear rates for men's, women's, and kids' garments. Call us for custom or specialty items.",
+    "subtitle": "Organised by category — garments, kids, household, and add-ons. Confirmed rates shown; specialty items marked Ask until quoted at the counter.",
     "categories": {
       "mens": "Men's",
       "womens": "Women's",
-      "kids": "Kids'"
+      "kids": "Kids'",
+      "household": "Household",
+      "addons": "Add-ons"
     },
-    "note": "Prices in INR. Specialty or heavily soiled items may vary — ask at the counter.",
-    "callCustom": "Call for custom items"
+    "note": "Prices in INR. Same rates at both branches. Heavily soiled, silk, embroidered, or specialty items may vary — ask at the counter.",
+    "callCustom": "Call for custom items",
+    "policyTitle": "Service notes",
+    "policies": {
+      "turnaroundIron": "Ironing: same day or next day depending on load",
+      "turnaroundDry": "Dry cleaning: typically 2–3 days",
+      "sameBranches": "Rates are the same at both Sai Laundry branches",
+      "askCounter": "Items marked Ask are quoted after inspection"
+    },
+    "notes": {
+      "singleItemNote": "Any one garment (e.g. shirt or pant)",
+      "delicateNote": "Silk / delicate — inspected before quoting",
+      "addonNote": "Charged as an add-on to the base service",
+      "expressNote": "Faster turnaround when capacity allows",
+      "washFoldNote": "Usually by weight or bundle — confirm at counter",
+      "commercialNote": "Volume pricing for businesses on request"
+    },
+    "items": {
+      "pantShirt": "Pant + Shirt",
+      "singleItem": "Single Item",
+      "shirt": "Shirt",
+      "pant": "Pant / Trouser",
+      "shirtStarch": "Shirt (Starch)",
+      "pathani": "Pathani Dress (Zhubba)",
+      "kurta": "Kurta",
+      "blazer": "Blazer",
+      "suit2pc": "Suit (2-piece)",
+      "coat": "Coat",
+      "waistcoat": "Waistcoat",
+      "sherwani": "Sherwani",
+      "jeans": "Jeans",
+      "tshirt": "T-Shirt",
+      "tie": "Tie",
+      "punjabiOdhani": "Punjabi Dress + Odhani",
+      "saree6": "Saree (6 War)",
+      "saree9": "Saree (9 War)",
+      "sareeRollPress": "Saree Roll Press",
+      "silkSaree": "Silk / Heavy Saree",
+      "blouse": "Blouse",
+      "onePiece": "One Piece",
+      "kurti": "Kurti",
+      "lehenga": "Lehenga",
+      "gown": "Gown",
+      "dupatta": "Dupatta",
+      "shawl": "Shawl",
+      "legginTop": "Top + Leggings",
+      "kidsBlazer": "Kid's Blazer",
+      "kidsDress": "Kid's Dress",
+      "kidsShirt": "Kid's Shirt",
+      "kidsPant": "Kid's Pant",
+      "schoolUniform": "School Uniform Set",
+      "kidsEthnic": "Kid's Ethnic Wear",
+      "blanketSingle": "Blanket (Single)",
+      "blanketDouble": "Blanket (Double)",
+      "bedsheetSingle": "Bedsheet (Single)",
+      "bedsheetDouble": "Bedsheet (Double)",
+      "curtainPerPanel": "Curtain (per panel)",
+      "carpetSmall": "Carpet / Rug (Small)",
+      "carpetLarge": "Carpet / Rug (Large)",
+      "sofaSeat": "Sofa (per seat)",
+      "cushionCover": "Cushion Cover",
+      "towel": "Towel",
+      "shoePair": "Shoes (pair)",
+      "steamIronExtra": "Steam Iron (add-on)",
+      "expressService": "Express Service",
+      "starchExtra": "Extra Starch",
+      "washFoldKg": "Wash & Fold",
+      "commercialQuote": "Commercial / Hotel Quote"
+    }
   },
   "gallery": {
     "eyebrow": "Gallery",
@@ -142,9 +314,10 @@
   "branches": {
     "eyebrow": "Our branches",
     "title": "Two doors. One family standard.",
-    "subtitle": "Visit either Sai Laundry branch in Shiroli. Same care, same values.",
+    "subtitle": "Visit either Sai Laundry branch in Shiroli. Same care, same rates, same values.",
     "hoursOpen": "Wednesday – Monday · 9:00 AM – 8:00 PM",
-    "hoursClosed": "Tuesday · Closed"
+    "hoursClosed": "Tuesday · Closed",
+    "sameRates": "Price list is the same at both branches"
   },
   "contact": {
     "eyebrow": "Contact",
@@ -162,7 +335,16 @@
     "t2Quote": "Transparent pricing and quick service. My go-to for formal wear and weekly laundry.",
     "t3Name": "Sneha Kulkarni",
     "t3Role": "Local family",
-    "t3Quote": "A true family business. They treat every saree and garment with genuine care."
+    "t3Quote": "A true family business. They treat every saree and garment with genuine care.",
+    "t4Name": "Rahul Jadhav",
+    "t4Role": "Student",
+    "t4Quote": "Easy walk-in service and fair rates. Perfect for uniforms and everyday clothes.",
+    "t5Name": "Meena Shinde",
+    "t5Role": "Shiroli Pulachi",
+    "t5Quote": "I bring my blankets and curtains here every season. Reliable and honest.",
+    "t6Name": "Vikram Patil",
+    "t6Role": "Small business owner",
+    "t6Quote": "Clear communication and consistent quality — exactly what you want from a local laundry."
   },
   "faq": {
     "q1": "Do you offer pickup or delivery?",
@@ -172,14 +354,28 @@
     "q3": "What are your working hours?",
     "a3": "We are open Wednesday to Monday, 9:00 AM to 8:00 PM. Closed on Tuesday.",
     "q4": "How does pricing work?",
-    "a4": "Our full price list is on the Pricing page, organized by men's, women's, and kids' garments with iron and dry-clean rates.",
+    "a4": "Our full price list is on the Pricing page by category (men's, women's, kids', household, add-ons). Specialty items are marked Ask and quoted after inspection.",
     "q5": "Can I message you on WhatsApp?",
-    "a5": "Yes. Use the WhatsApp button to chat with either branch — it's the fastest way to ask a quick question."
+    "a5": "Yes. Use the WhatsApp button to chat with either branch — it's the fastest way to ask a quick question.",
+    "q6": "How long does dry cleaning take?",
+    "a6": "Dry cleaning typically takes 2–3 days. Ironing is often same day or next day depending on the day's load.",
+    "q7": "Are rates the same at both branches?",
+    "a7": "Yes. Both branches follow the same price list and the same family standard of care.",
+    "q8": "Do you clean wedding sarees and sherwanis?",
+    "a8": "Yes. Wedding and festive wear is handled with extra care. Final rates are confirmed at the counter after inspecting the garment.",
+    "q9": "Can I get starch on shirts?",
+    "a9": "Yes. Shirt starch is on our price list, and extra starch can be requested as an add-on.",
+    "q10": "Do you wash school uniforms or hostel laundry?",
+    "a10": "Yes. We regularly handle uniforms and practical laundry for students and local staff — walk in with your items.",
+    "q11": "What if an item is heavily stained or delicate?",
+    "a11": "Tell us at drop-off. Delicate, silk, embroidered, or heavily soiled pieces are inspected first so we can advise the right care and rate.",
+    "q12": "Do you clean blankets, curtains, and sofas?",
+    "a12": "Yes. Household textiles are part of our services. Many are quoted at the counter based on size and fabric."
   },
   "footer": {
     "tagline": "Premium laundry & dry cleaning since 2001",
     "rights": "All rights reserved.",
     "established": "Established 2001 · Shiroli Pulachi, Kolhapur"
   },
-  "whatsappMessage": "Hello Sai Laundry, I would like to know more about your services."
+  "whatsappMessage": "Hello Sai Laundry, I would like to know more about your services and rates."
 }
